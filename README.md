@@ -28,11 +28,11 @@ Founder and sole developer of **[KDramaChecklist.com](https://kdramachecklist.co
 <table>
   <tr>
     <td valign="top" width="100%">
-      <h3>📺 KDramaChecklist &nbsp;<a href="https://kdramachecklist.com"><img src="https://img.shields.io/badge/Live-kdramachecklist.com-050911?style=flat-square&logo=android&logoColor=aaff45" /></a> &nbsp;<img src="https://img.shields.io/badge/Google_Play-Live-050911?style=flat-square&logo=googleplay&logoColor=aaff45" /></h3>
+      <h3>📺 KDramaChecklist &nbsp;<a href="https://kdramachecklist.com"><img src="https://img.shields.io/badge/Live-kdramachecklist.com-050911?style=flat-square&logo=android&logoColor=aaff45" /></a> &nbsp;<a href="https://play.google.com/store/apps/details?id=com.kdramachecklist.app"><img src="https://img.shields.io/badge/Google_Play-Live-050911?style=flat-square&logo=googleplay&logoColor=aaff45" /></a></h3>
       <p><strong>Founder &amp; Developer &nbsp;·&nbsp; 2025 – Present</strong></p>
       <p>
         Designed, built, and launched a web app for K-Drama fans to track, rate, and manage their watchlists.
-        Live at <a href="https://kdramachecklist.com">kdramachecklist.com</a> and on the Google Play Store, with real users actively testing and submitting feedback.
+        Live at <a href="https://kdramachecklist.com">kdramachecklist.com</a> and on the <a href="https://play.google.com/store/apps/details?id=com.kdramachecklist.app">Google Play Store</a>, with real users actively testing and submitting feedback.
       </p>
       <p>
         Full product ownership — from concept and UI design through to deployment, domain management, user feedback, and iterative bug fixing.
