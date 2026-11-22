@@ -19,7 +19,7 @@ Software Engineering graduate · Founder of KDramaChecklist.com · Building secu
 
 I'm a Software Engineering graduate from the **University of Hertfordshire**, focused on building efficient, reliable, and secure software — from distributed systems down to the UI. I take ideas from concept to production: writing clean code, validating with real users, and iterating fast.
 
-Founder and sole developer of **[KDramaChecklist.com](https://kdramachecklist.com)** — a live product with real users, launching soon on Google Play. My wider work spans **distributed systems**, **IoT security**, **data analytics**, and **full-stack development**.
+Founder and sole developer of **[KDramaChecklist.com](https://kdramachecklist.com)** — a live product with real users, now available on the web and the Google Play Store. My wider work spans **distributed systems**, **IoT security**, **data analytics**, and **full-stack development**.
 
 ---
 
@@ -28,11 +28,11 @@ Founder and sole developer of **[KDramaChecklist.com](https://kdramachecklist.co
 <table>
   <tr>
     <td valign="top" width="100%">
-      <h3>📺 KDramaChecklist &nbsp;<a href="https://kdramachecklist.com"><img src="https://img.shields.io/badge/Live-kdramachecklist.com-050911?style=flat-square&logo=android&logoColor=aaff45" /></a> &nbsp;<img src="https://img.shields.io/badge/Google_Play-Coming_Soon-050911?style=flat-square&logo=googleplay&logoColor=aaff45" /></h3>
+      <h3>📺 KDramaChecklist &nbsp;<a href="https://kdramachecklist.com"><img src="https://img.shields.io/badge/Live-kdramachecklist.com-050911?style=flat-square&logo=android&logoColor=aaff45" /></a> &nbsp;<img src="https://img.shields.io/badge/Google_Play-Live-050911?style=flat-square&logo=googleplay&logoColor=aaff45" /></h3>
       <p><strong>Founder &amp; Developer &nbsp;·&nbsp; 2025 – Present</strong></p>
       <p>
         Designed, built, and launched a web app for K-Drama fans to track, rate, and manage their watchlists.
-        Live at <a href="https://kdramachecklist.com">kdramachecklist.com</a>, actively onboarding users ahead of a Google Play Store release.
+        Live at <a href="https://kdramachecklist.com">kdramachecklist.com</a> and on the Google Play Store, with real users actively testing and submitting feedback.
       </p>
       <p>
         Full product ownership — from concept and UI design through to deployment, domain management, user feedback, and iterative bug fixing.
@@ -117,5 +117,5 @@ I'm open to **software engineering roles**, freelance projects, and collaboratio
 ---
 
 <div align="center">
-  <sub>Founder · KDramaChecklist.com &nbsp;·&nbsp; Open to opportunities &nbsp;·&nbsp; <a href="https://dsmithin.github.io/my-portfolio/">View Portfolio →</a></sub>
+  <sub>Founder · KDramaChecklist.com &nbsp;·&nbsp; Open to opportunities &nbsp;·&nbsp; <a href="https://krisztian-kovacs-sotet.github.io/my-portfolio/">View Portfolio →</a></sub>
 </div>
