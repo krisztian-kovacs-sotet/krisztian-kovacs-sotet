@@ -21,7 +21,7 @@ An app for K-drama fans to track, rate and manage their watchlists. I designed, 
 | Project | What it does | Built with |
 |---|---|---|
 | [NetWatch](https://github.com/krisztian-kovacs-sotet/netwatch) | Home network monitor that inventories devices and alerts on new or changed ones. Every push is tested against SQLite and PostgreSQL. | Python, REST API, PostgreSQL, Docker |
-| [ForgeFS](https://github.com/krisztian-kovacs-sotet/ForgeFS) | Distributed file storage designed to replicate chunks across nodes, verify them with SHA-256 and recover from node failure. In development. | C++20, OpenSSL, SQLite, Docker |
+| [ForgeFS](https://github.com/krisztian-kovacs-sotet/ForgeFS) | Distributed file storage that replicates chunks across nodes, verifies them with SHA-256 and survives a node failure. 52 automated tests run on every push. | C++20, OpenSSL, SQLite, Docker |
 | [IoT Security](https://github.com/krisztian-kovacs-sotet/iot-security-project) | Encrypted, authenticated MQTT messaging, with an attacker script that shows forged messages being rejected. | Python, MQTT, ChaCha20, HMAC |
 | [Godot Projects](https://github.com/krisztian-kovacs-sotet/Godot-Projects) | A small 2D platformer. | Godot, GDScript |
 
